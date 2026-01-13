@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>dotnet-AXPO_ETRMCodingChallenge_AlvaroGrafia-652047a8-5bc8-48d0-8427-60c254f13e2f</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.1" />
+    <PackageReference Include="Serilog.Extensions.Logging.File" Version="3.0.0" />
+    <PackageReference Include="TimeZoneConverter" Version="7.2.0" />
+  </ItemGroup>
+  
+  <ItemGroup>
+  <Reference Include="PowerService">
+    <HintPath>lib\PowerService\PowerService.dll</HintPath>
+  </Reference>
+</ItemGroup>
+</Project>
